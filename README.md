@@ -10,6 +10,6 @@ Leistungsnachweis-2-Informatik
 
 ## Konzept
 
-- Unsere Gruppe untersucht die Entwicklung der Kindersterblichkeit (Kinder unter fünf Jahren) in der Schweiz, Brasilien, Kambodscha Afghanistan und Nigeria seit dem Jahre 2000.
-- Unteranderem zeigen wir auf welches Land die grösste prozentuale Abnahme seit dem hatte.
+- Unsere Gruppe untersucht die Entwicklung der Kindersterblichkeit (Todesfälle von Kindern unter fünf Jahren) seit dem Jahr 2000 in fünf Ländern: der Schweiz, Brasilien, Kambodscha, Afghanistan und Nigeria. Die Länder wurden so gewählt, dass sie verschiedene Weltregionen abdecken.
+- Unteranderem zeigen wir auf welche Länder die grösste resp. kleinste Entwicklungen zeigen.
 
